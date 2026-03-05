@@ -1,0 +1,3 @@
+# THT Shield for Arduino UNO
+
+This design is a simplification of the Arduino Mega shield for simpler applications. It implements the design as a two layer THT PCB, where the IO and power regulation circuits can be assembled and the TTL-MAX485 module can be mounted. The idea is to make the board accessible to anyone, so the THT components can be easily soldered and assembled with the components and tools available in Bolivia.

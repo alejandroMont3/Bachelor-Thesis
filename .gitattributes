@@ -1,0 +1,11 @@
+# Handle line endings automatically for text files
+* text=auto
+
+# Force hardware/CAD files to be treated as binary 
+# This prevents Git from modifying line endings in your designs
+*.brd binary
+*.sch binary
+*.gbr binary
+*.xln binary
+*.b#* binary
+*.s#* binary
